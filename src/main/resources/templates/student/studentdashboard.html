@@ -16,7 +16,7 @@
 										<img alt="image not found" height="150px" width="150px" class="rounded-circle mt-3 mb-2" src="../images/user.jpg">
 									</div>
 									<div class="p-3">
-										<form method="post" class="px-4" style="display: flex; justify-content: space-around;" enctype="multipart/form-data">
+										<form th:action="@{/student/stdhome}" method="post" class="px-4" style="display: flex; justify-content: space-around;" enctype="multipart/form-data">
 											<input type="file" name="file" required="required" class="form-control w-50 mx-1" >
 											<button type="submit" class="btn btn-primary w-50 mx-1">Upload Pic</button>
 										</form>

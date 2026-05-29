@@ -56,11 +56,11 @@ public class StudentController {
 		}
 		
 	}
-	@PostMapping("stdhome")
-	public String UploadPic(@RequestParam MultipartFile file, RedirectAttributes attributes, HttpSession session) {
+	@PostMapping("/stdhome")
+	public String UploadPic(@RequestParam("profilepic") MultipartFile file, RedirectAttributes attributes, HttpSession session) {
 		try {
 			String storageFileName=file.getOriginalFilename();
-			String uploadDir="public/profile/";
+			String uploadDir="src/main/resources/static/profile/";
 			Path uploadPath=Paths.get(uploadDir);
 			if(!Files.exists(uploadPath)){
 				Files.createDirectories(uploadPath);
